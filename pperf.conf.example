@@ -1,0 +1,30 @@
+# pperf — example config
+# Copy to pperf.conf and edit:
+#   cp pperf.conf.example pperf.conf
+
+# --- Server or Client ---
+Type = Server
+IP addr = 203.0.113.50
+Protocol = TCP
+Port = 5201
+
+# Npckt = 0 — unlimited send (Ctrl+C to stop)
+# Npckt = N — this node sends exactly N packets then stops sending (receive continues)
+Npckt = 0
+
+# Data = counter — payload bytes 0, 1, 2, … (wraps mod 256 after 255)
+# Data = rand   — random payload fill
+Data = counter
+
+# Size = K    — fixed payload size (bytes)
+# Size = rand — random payload size (64..1400 bytes)
+Size = 1400
+
+# --- Client (uncomment and use on the other host) ---
+# Type = Client
+# IP addr = 203.0.113.10
+# Protocol = TCP
+# Port = 5201
+# Npckt = 0
+# Data = counter
+# Size = 1400

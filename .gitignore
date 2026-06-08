@@ -1,0 +1,4 @@
+pperf.conf
+__pycache__/
+*.pyc
+*.pyo
